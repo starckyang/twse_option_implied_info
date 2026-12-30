@@ -1,7 +1,7 @@
 {
   "method_version": "1",
-  "last_updated": "2026-12-30T01:43:44+08:00",
-  "last_trade_date": "2026-12-29",
+  "last_updated": "2026-12-31T01:27:46+08:00",
+  "last_trade_date": "2026-12-30",
   "params": {
     "risk_free_rate": 0.015,
     "price_basis": "settle",
